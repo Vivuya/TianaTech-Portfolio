@@ -2615,3 +2615,65 @@ body {
     outline: 2px solid #F2A987;
     outline-offset: 4px;
 }
+
+
+
+/* =====================================
+   BACK TO TOP BUTTON
+===================================== */
+
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #5C0F21;
+    color: #FCE3E8;
+
+    border: 1px solid #E4677F;
+    border-radius: 50%;
+
+    cursor: pointer;
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    transition: all 0.35s ease;
+
+    box-shadow: 0 6px 20px rgba(43, 7, 16, 0.25);
+}
+
+.back-to-top svg {
+    width: 23px;
+    height: 23px;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: #C82A4C;
+    color: #FFFFFF;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(200, 42, 76, 0.4);
+}
+
+@media (max-width: 600px) {
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        right: 18px;
+        bottom: 18px;
+    }
+}
