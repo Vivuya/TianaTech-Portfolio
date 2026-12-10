@@ -2972,3 +2972,15 @@ body {
     }
 }
 
+
+
+
+/* FIX: ENSURE SERVICES CONTENT SHOWS ON PHONES */
+
+@media (max-width: 600px) {
+    .js-enabled #services [data-reveal] {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+}
