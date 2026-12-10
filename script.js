@@ -9,7 +9,7 @@ document.documentElement.classList.add("js-enabled");
 function initializeAboutAnimations() {
 
     const aboutElements = document.querySelectorAll(
-        "#about [data-reveal], #skills [data-reveal], #projects [data-reveal], #contact [data-reveal], #footer [data-reveal]"
+        "#about [data-reveal], #skills [data-reveal],  #services [data-reveal], #projects [data-reveal], #contact [data-reveal], #footer [data-reveal]"
     );
 
     // Show everything if there is nothing to animate
