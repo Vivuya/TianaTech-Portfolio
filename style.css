@@ -2940,7 +2940,7 @@ body {
 ========================================== */
 
 .js-enabled [data-reveal] {
-    opacity: 0;
+    opacity: 1;
     transition:
         opacity 0.8s ease,
         transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -2974,13 +2974,3 @@ body {
 
 
 
-
-/* FIX: ENSURE SERVICES CONTENT SHOWS ON PHONES */
-
-@media (max-width: 600px) {
-    .js-enabled #services [data-reveal] {
-        opacity: 1 !important;
-        visibility: visible !important;
-        transform: none !important;
-    }
-}
