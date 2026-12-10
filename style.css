@@ -923,82 +923,6 @@ body {
 
 
 
-/* ==================================================
-   PORTFOLIO SCROLL REVEAL ANIMATIONS
-   ABOUT + SKILLS
-================================================== */
-
-.js-enabled [data-reveal] {
-    opacity: 0;
-}
-
-.js-enabled [data-reveal="left"].is-visible {
-    animation: revealFromLeft 1s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.js-enabled [data-reveal="right"].is-visible {
-    animation: revealFromRight 1s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.js-enabled [data-reveal="bottom"].is-visible {
-    animation: revealFromBottom 1s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@keyframes revealFromLeft {
-    from {
-        opacity: 0;
-        transform: translateX(-65px);
-    }
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-}
-
-@keyframes revealFromRight {
-    from {
-        opacity: 0;
-        transform: translateX(65px);
-    }
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-}
-
-@keyframes revealFromBottom {
-    from {
-        opacity: 0;
-        transform: translateY(45px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* Stagger the Skills cards */
-
-.js-enabled .skill-card:nth-child(2).is-visible {
-    animation-delay: 0.15s;
-}
-
-.js-enabled .skill-card:nth-child(3).is-visible {
-    animation-delay: 0.3s;
-}
-
-.js-enabled .skill-card:nth-child(4).is-visible {
-    animation-delay: 0.15s;
-}
-
-.js-enabled .skill-card:nth-child(5).is-visible {
-    animation-delay: 0.3s;
-}
-
-
-
-
-
 
 
 /* ==================================================
@@ -2938,15 +2862,15 @@ body {
 
 
 /* ==========================================
-   SMOOTH SCROLL REVEAL
+   ONE SCROLL REVEAL SYSTEM
 ========================================== */
 
 .js-enabled [data-reveal] {
     opacity: 0;
     transform: translateY(30px);
     transition:
-        opacity 1.5s ease,
-        transform 1.5s ease;
+        opacity 0.8s ease,
+        transform 0.8s ease;
 }
 
 /* Left animation */
@@ -2964,7 +2888,7 @@ body {
     transform: translateY(30px);
 }
 
-/* Visible content */
+/* Visible elements */
 .js-enabled [data-reveal].is-visible {
     opacity: 1;
     transform: translate(0, 0);
