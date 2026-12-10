@@ -2935,38 +2935,49 @@ body {
 
 
 
+
 /* ==========================================
-   SCROLL REVEAL ANIMATIONS
+   SMOOTH SCROLL REVEAL ANIMATIONS
 ========================================== */
 
+/* Initial hidden state */
 .js-enabled [data-reveal] {
     opacity: 0;
+    visibility: hidden;
     transition:
-        opacity 0.8s ease,
-        transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+        opacity 1.5s ease,
+        transform 1.5s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 1.5s;
+
+    will-change: opacity, transform;
 }
 
+/* Starting positions */
 .js-enabled [data-reveal="bottom"] {
-    transform: translateY(35px);
+    transform: translateY(45px);
 }
 
 .js-enabled [data-reveal="left"] {
-    transform: translateX(-35px);
+    transform: translateX(-45px);
 }
 
 .js-enabled [data-reveal="right"] {
-    transform: translateX(35px);
+    transform: translateX(45px);
 }
 
+/* When the user scrolls to the content */
 .js-enabled [data-reveal].is-visible {
     opacity: 1;
+    visibility: visible;
     transform: translate(0, 0);
+    transition-delay: 0s;
 }
 
-/* Respect reduced motion */
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
     .js-enabled [data-reveal] {
         opacity: 1;
+        visibility: visible;
         transform: none;
         transition: none;
     }
